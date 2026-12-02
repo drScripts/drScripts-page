@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drScripts (Nathanael Valentino Davis) — Backend &amp; AI Engineer</title>
+<meta name="description" content="Software engineer in Bandung building LLM WhatsApp assistants, park ticketing and bank payment integrations in TypeScript, Go and Java.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-480 -340 960 680'%3E%3Crect x='-480' y='-340' width='960' height='680' fill='%230a0a0a'/%3E%3Cg transform='translate(-30 10)' fill='none' stroke='white' stroke-width='64'%3E%3Cpath d='M-400 60A190 190 0 1 1 -20 60A190 190 0 1 1 -400 60M-20 -280V250M120 -100V250M120 70Q120 -100 300 -100M330 250H490'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" data-bar>
+  <a class="bar__mark" href="#top"><svg class="mark" viewBox="-470 -330 960 640" aria-hidden="true" focusable="false"><g transform="translate(-30 10)">
+        <path class="m sg--bowl" d="M-400 60 A190 190 0 1 1 -20 60 A190 190 0 1 1 -400 60"/>
+        <path class="m sg--stem" d="M-20 -280 L-20 250"/>
+        <path class="m sg--rstem" d="M120 -100 L120 250"/>
+        <path class="m sg--arm" d="M120 70 Q120 -100 300 -100"/>
+        <path class="m sg--cursor" d="M330 250 L490 250"/>
+      </g></svg><span>drScripts</span></a>
+  <nav class="bar__nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero: a ring of real screens around the title -->
+  <section class="hero" id="top" data-theme="blue" aria-labelledby="hero-title">
+    <svg class="sigil" data-sigil viewBox="-500 -500 1000 1000" aria-hidden="true" focusable="false">
+      <g transform="translate(-30 10)">
+        <path class="sg sg--bowl" pathLength="1" d="M-400 60 A190 190 0 1 1 -20 60 A190 190 0 1 1 -400 60"/>
+        <path class="sg sg--stem" pathLength="1" d="M-20 -280 L-20 250"/>
+        <path class="sg sg--rstem" pathLength="1" d="M120 -100 L120 250"/>
+        <path class="sg sg--arm" pathLength="1" d="M120 70 Q120 -100 300 -100"/>
+        <path class="sg sg--cursor" pathLength="1" d="M330 250 L490 250"/>
+      </g>
+    </svg>
+    <div class="ring" data-ring>
+<a class="frame" href="#p-memorylane" data-project="memorylane" style="--c:0.0000;--s:-1.0500;--w:84;--r:0.0deg;--d:0" aria-label="Memorylane, 2025"><img src="assets/work/memorylane-2.webp" alt="" width="281" height="640"></a>
+<a class="frame frame--tall" href="#p-tmii" data-project="tmii" style="--c:0.1212;--s:-0.9185;--w:87;--r:28.0deg;--d:1" aria-label="TMII Ticketing, 2022–24"><img src="assets/work/tmii-1.webp" alt="" width="332" height="524"></a>
+<a class="frame" href="#p-waysbook" data-project="waysbook" style="--c:-0.1212;--s:-0.9185;--w:87;--r:-28.0deg;--d:2" aria-label="WaysBook, 2022"><img src="assets/work/waysbook-1.webp" alt="" width="540" height="311"></a>
+<a class="frame frame--tall frame--extra" href="#p-foodmarket" data-project="foodmarket" style="--c:0.2897;--s:-0.7205;--w:92;--r:25.1deg;--d:3" aria-label="Foodmarket, 2022"><img src="assets/work/foodmarket-2.webp" alt="" width="215" height="449"></a>
+<a class="frame frame--extra" href="#p-microgen" data-project="microgen" style="--c:-0.2897;--s:-0.7205;--w:92;--r:-25.1deg;--d:4" aria-label="Microgen, 2022"><img src="assets/work/microgen-2.webp" alt="" width="668" height="384"></a>
+<a class="frame frame--tall" href="#p-dumbmerch" data-project="dumbmerch" style="--c:0.4526;--s:-0.5065;--w:97;--r:21.8deg;--d:5" aria-label="DumbMerch, 2022"><img src="assets/work/dumbmerch-1.webp" alt="" width="540" height="311"></a>
+<a class="frame" href="#p-kontenbase" data-project="kontenbase" style="--c:-0.4526;--s:-0.5065;--w:97;--r:-21.8deg;--d:6" aria-label="Kontenbase, 2022"><img src="assets/work/kontenbase-1.webp" alt="" width="825" height="474"></a>
+<a class="frame frame--tall" href="#p-todos" data-project="todos" style="--c:0.6069;--s:-0.2735;--w:102;--r:18.4deg;--d:7" aria-label="Todos, 2022"><img src="assets/work/todos-2.webp" alt="" width="199" height="403"></a>
+<a class="frame" href="#p-kidsministry" data-project="kidsministry" style="--c:-0.6069;--s:-0.2735;--w:102;--r:-18.4deg;--d:8" aria-label="Kidsministry, 2021"><img src="assets/work/kidsministry-1.webp" alt="" width="630" height="362"></a>
+<a class="frame frame--tall" href="#p-foodmarket" data-project="foodmarket" style="--c:0.7489;--s:-0.0165;--w:108;--r:14.5deg;--d:9" aria-label="Foodmarket, 2022"><img src="assets/work/foodmarket-3.webp" alt="" width="242" height="509"></a>
+<a class="frame" href="#p-waysbook" data-project="waysbook" style="--c:-0.7489;--s:-0.0165;--w:108;--r:-14.5deg;--d:10" aria-label="WaysBook, 2022"><img src="assets/work/waysbook-3.webp" alt="" width="560" height="322"></a>
+<a class="frame frame--tall frame--extra" href="#p-tmii" data-project="tmii" style="--c:0.8718;--s:0.2715;--w:114;--r:10.2deg;--d:11" aria-label="TMII Ticketing, 2022–24"><img src="assets/work/tmii-3.webp" alt="" width="328" height="527"></a>
+<a class="frame frame--extra" href="#p-microgen" data-project="microgen" style="--c:-0.8718;--s:0.2715;--w:114;--r:-10.2deg;--d:12" aria-label="Microgen, 2022"><img src="assets/work/microgen-1.webp" alt="" width="668" height="384"></a>
+<a class="frame frame--tall" href="#p-dumbmerch" data-project="dumbmerch" style="--c:0.9625;--s:0.5950;--w:122;--r:5.3deg;--d:13" aria-label="DumbMerch, 2022"><img src="assets/work/dumbmerch-3.webp" alt="" width="560" height="322"></a>
+<a class="frame" href="#p-kontenbase" data-project="kontenbase" style="--c:-0.9625;--s:0.5950;--w:122;--r:-5.3deg;--d:14" aria-label="Kontenbase, 2022"><img src="assets/work/kontenbase-2.webp" alt="" width="825" height="474"></a>
+<a class="frame frame--tall" href="#p-todos" data-project="todos" style="--c:1.0000;--s:0.9500;--w:130;--r:0.0deg;--d:15" aria-label="Todos, 2022"><img src="assets/work/todos-1.webp" alt="" width="207" height="418"></a>
+<a class="frame" href="#p-kidsministry" data-project="kidsministry" style="--c:-1.0000;--s:0.9500;--w:130;--r:-0.0deg;--d:16" aria-label="Kidsministry, 2021"><img src="assets/work/kidsministry-3.webp" alt="" width="560" height="322"></a>
+<a class="frame frame--bar" href="#p-foodmarket" data-project="foodmarket" style="--c:-0.6200;--s:0.8000;--w:127;--r:0.0deg;--d:17" aria-label="Foodmarket, 2022"><img src="assets/work/foodmarket-5.webp" alt="" width="236" height="496"></a>
+<a class="frame frame--bar" href="#p-dumbmerch" data-project="dumbmerch" style="--c:-0.3100;--s:0.8000;--w:127;--r:0.0deg;--d:18" aria-label="DumbMerch, 2022"><img src="assets/work/dumbmerch-5.webp" alt="" width="560" height="322"></a>
+<a class="frame frame--bar" href="#p-microgen" data-project="microgen" style="--c:0.0000;--s:0.8000;--w:127;--r:0.0deg;--d:19" aria-label="Microgen, 2022"><img src="assets/work/microgen-3.webp" alt="" width="668" height="384"></a>
+<a class="frame frame--bar" href="#p-waysbook" data-project="waysbook" style="--c:0.3100;--s:0.8000;--w:127;--r:0.0deg;--d:20" aria-label="WaysBook, 2022"><img src="assets/work/waysbook-5.webp" alt="" width="560" height="322"></a>
+<a class="frame frame--bar" href="#p-memorylane" data-project="memorylane" style="--c:0.6200;--s:0.8000;--w:127;--r:0.0deg;--d:21" aria-label="Memorylane, 2025"><img src="assets/work/memorylane-3.webp" alt="" width="281" height="640"></a>
+    </div>
+    <div class="hero__core">
+      <h1 class="lines" id="hero-title">
+        <span class="line"><span data-line style="--i:0">Backends that</span></span>
+        <span class="line"><span data-line style="--i:1">talk back</span></span>
+      </h1>
+      <p class="hero__sub" data-hero-sub aria-live="polite"><span data-default>I’m Nathanael Valentino Davis, better known as drScripts: a software engineer in Bandung building LLM WhatsApp assistants, park ticketing and bank payments.</span></p>
+      <a class="btn hero__btn" href="#contact" data-magnet><span>Start a conversation</span></a>
+    </div>
+  </section>
+
+  <!-- Callsign -->
+  <section class="call" id="callsign" data-theme="light" aria-labelledby="callsign-title">
+    <h2 class="call__word" id="callsign-title"><span data-call>drScripts</span></h2>
+    <div class="call__row">
+      <div class="call__story" data-reveal>
+        <p class="call__lead">I wanted to be a doctor. Somewhere along the way the stethoscope became a terminal, and the prescriptions became scripts.</p>
+        <p>The name stuck, and so did the habit: find the cause, treat the cause, never just the symptom. It is why I trace every bug to its first wrong turn before I touch a line.</p>
+        <p>Call me Nathanael, or call me drScripts, the name I use everywhere else.</p>
+      </div>
+      <figure class="rx" data-rx data-reveal>
+        <figcaption class="sr">A doctor’s prescription, written as a script</figcaption>
+        <pre><code data-rx-code>Rx   drScripts, M.D. (not quite)
+
+patient    production
+diagnosis  flaky deploys, 3am pages
+dose       one script, daily
+refills    unlimited
+
+$ ./cure --root-cause
+&gt; traced the first wrong turn
+&gt; fixed the class, not the case
+&gt; tests green. discharged.</code></pre>
+        <button class="rx__again" type="button" data-rx-again>Write it again</button>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Now: what I build today, and the live replay -->
+  <section class="now" id="now" data-theme="dark" aria-labelledby="now-title">
+    <div class="now__text" data-reveal>
+      <h2 class="h-head" id="now-title">An AI on WhatsApp</h2>
+      <p class="strong">At HomeMaster I build the assistant that answers customers and cleaners on WhatsApp: reschedules, cancellations, complaints, re-cleans, sick-leave cover and reassigning jobs.</p>
+      <p>When a conversation goes wrong I read it turn by turn to the first wrong step, fix that, and cover the whole class of cases with unit and full-conversation tests.</p>
+      <p>I also build the cleaners’ mobile web app and the admin console behind it, and look after the templates, feature flags, migrations and prompt size budgets.</p>
+      <p>Nothing reaches production before a staging walkthrough and the deploy checks. Try a message on the right to see how a turn is handled.</p>
+    </div>
+
+    <div class="demo" data-demo data-reveal>
+      <div class="demo__pick" role="group" aria-label="Pick a message to send">
+        <button class="chip is-on" type="button" data-scenario="reschedule">Move my clean</button>
+        <button class="chip" type="button" data-scenario="sick">Cleaner is sick</button>
+        <button class="chip" type="button" data-scenario="complaint">Not cleaned well</button>
+      </div>
+      <div class="demo__body">
+        <div class="phone" data-ui>
+          <div class="phone__top">
+            <span class="phone__avatar" aria-hidden="true">H</span>
+            <span><b data-chat-name>HomeMaster</b><small data-chat-status>online</small></span>
+          </div>
+          <ol class="phone__log" data-log aria-live="polite">
+            <li class="msg msg--in">Hi, can we move Friday’s clean to Saturday morning?</li>
+            <li class="msg msg--out">Sure. Saturday 7 Dec at 9:00 works for your cleaner, Ana. Shall I move it?</li>
+          </ol>
+          <button class="phone__replay" type="button" data-replay>Send again</button>
+        </div>
+        <div class="trace" data-ui>
+          <h3 class="trace__title">How the turn is handled</h3>
+          <ol class="trace__steps" data-steps>
+            <li><span>Read the message</span><b>intent: reschedule</b></li>
+            <li><span>Find the booking</span><b>Fri 6 Dec, 9:00, 3h</b></li>
+            <li><span>Check the cleaner’s day</span><b>Sat 9:00 is free</b></li>
+            <li><span>Feature flag</span><b>reschedule on</b></li>
+            <li><span>Write the reply from these facts</span><b>sent</b></li>
+          </ol>
+          <p class="trace__time"><span data-total>1.84</span> s from message to reply</p>
+        </div>
+      </div>
+      <p class="demo__note">A replay of the flow with made-up names and times.</p>
+    </div>
+  </section>
+
+  <!-- Work: the contact sheet -->
+  <section class="work" id="work" data-theme="light" aria-labelledby="work-title">
+    <div class="work__rail">
+      <h2 class="h-lead" id="work-title">Work</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="is-on" data-filter="all">All nine</button>
+        <button type="button" data-filter="systems">Systems</button>
+        <button type="button" data-filter="apps">Apps</button>
+      </div>
+      <p class="work__hint">Open any screen to see the project. On a phone, swipe a row for more.</p>
+    </div>
+    <div class="work__sheet" data-sheet>
+<div class="pair">
+      <article class="strip" id="p-memorylane" data-group="systems" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="memorylane" data-index="0" aria-label="Open Memorylane, screen 1"><img src="assets/work/memorylane-1.webp" alt="Memorylane screen 1" width="640" height="330" loading="lazy"></button><button class="shot" type="button" data-project="memorylane" data-index="1" aria-label="Open Memorylane, screen 2"><img src="assets/work/memorylane-2.webp" alt="Memorylane screen 2" width="281" height="640" loading="lazy"></button><button class="shot" type="button" data-project="memorylane" data-index="2" aria-label="Open Memorylane, screen 3"><img src="assets/work/memorylane-3.webp" alt="Memorylane screen 3" width="281" height="640" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="memorylane">Memorylane</button>
+          <span class="strip__what">Care on WhatsApp</span>
+          <span class="strip__year">2025</span>
+        </p>
+      </article>
+      <article class="strip" id="p-tmii" data-group="systems" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="tmii" data-index="0" aria-label="Open TMII Ticketing, screen 1"><img src="assets/work/tmii-1.webp" alt="TMII Ticketing screen 1" width="332" height="524" loading="lazy"></button><button class="shot" type="button" data-project="tmii" data-index="1" aria-label="Open TMII Ticketing, screen 2"><img src="assets/work/tmii-2.webp" alt="TMII Ticketing screen 2" width="332" height="530" loading="lazy"></button><button class="shot" type="button" data-project="tmii" data-index="2" aria-label="Open TMII Ticketing, screen 3"><img src="assets/work/tmii-3.webp" alt="TMII Ticketing screen 3" width="328" height="527" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="tmii">TMII Ticketing</button>
+          <span class="strip__what">Park gate payments</span>
+          <span class="strip__year">2022–24</span>
+        </p>
+      </article></div>
+      <article class="strip" id="p-microgen" data-group="systems" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="microgen" data-index="0" aria-label="Open Microgen, screen 1"><img src="assets/work/microgen-1.webp" alt="Microgen screen 1" width="668" height="384" loading="lazy"></button><button class="shot" type="button" data-project="microgen" data-index="1" aria-label="Open Microgen, screen 2"><img src="assets/work/microgen-2.webp" alt="Microgen screen 2" width="668" height="384" loading="lazy"></button><button class="shot" type="button" data-project="microgen" data-index="2" aria-label="Open Microgen, screen 3"><img src="assets/work/microgen-3.webp" alt="Microgen screen 3" width="668" height="384" loading="lazy"></button><button class="shot" type="button" data-project="microgen" data-index="3" aria-label="Open Microgen, screen 4"><img src="assets/work/microgen-4.webp" alt="Microgen screen 4" width="668" height="384" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="microgen">Microgen</button>
+          <span class="strip__what">Low-code backend generator</span>
+          <span class="strip__year">2022</span>
+        </p>
+      </article>
+      <article class="strip" id="p-kontenbase" data-group="systems" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="kontenbase" data-index="0" aria-label="Open Kontenbase, screen 1"><img src="assets/work/kontenbase-1.webp" alt="Kontenbase screen 1" width="825" height="474" loading="lazy"></button><button class="shot" type="button" data-project="kontenbase" data-index="1" aria-label="Open Kontenbase, screen 2"><img src="assets/work/kontenbase-2.webp" alt="Kontenbase screen 2" width="825" height="474" loading="lazy"></button><button class="shot" type="button" data-project="kontenbase" data-index="2" aria-label="Open Kontenbase, screen 3"><img src="assets/work/kontenbase-3.webp" alt="Kontenbase screen 3" width="825" height="474" loading="lazy"></button><button class="shot" type="button" data-project="kontenbase" data-index="3" aria-label="Open Kontenbase, screen 4"><img src="assets/work/kontenbase-4.webp" alt="Kontenbase screen 4" width="825" height="474" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="kontenbase">Kontenbase</button>
+          <span class="strip__what">No-code app builder</span>
+          <span class="strip__year">2022</span>
+        </p>
+      </article><div class="pair">
+      <article class="strip" id="p-foodmarket" data-group="apps" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="foodmarket" data-index="0" aria-label="Open Foodmarket, screen 1"><img src="assets/work/foodmarket-1.webp" alt="Foodmarket screen 1" width="233" height="491" loading="lazy"></button><button class="shot" type="button" data-project="foodmarket" data-index="1" aria-label="Open Foodmarket, screen 2"><img src="assets/work/foodmarket-2.webp" alt="Foodmarket screen 2" width="215" height="449" loading="lazy"></button><button class="shot" type="button" data-project="foodmarket" data-index="2" aria-label="Open Foodmarket, screen 3"><img src="assets/work/foodmarket-3.webp" alt="Foodmarket screen 3" width="242" height="509" loading="lazy"></button><button class="shot" type="button" data-project="foodmarket" data-index="3" aria-label="Open Foodmarket, screen 4"><img src="assets/work/foodmarket-4.webp" alt="Foodmarket screen 4" width="237" height="498" loading="lazy"></button><button class="shot" type="button" data-project="foodmarket" data-index="4" aria-label="Open Foodmarket, screen 5"><img src="assets/work/foodmarket-5.webp" alt="Foodmarket screen 5" width="236" height="496" loading="lazy"></button><button class="shot" type="button" data-project="foodmarket" data-index="5" aria-label="Open Foodmarket, screen 6"><img src="assets/work/foodmarket-6.webp" alt="Foodmarket screen 6" width="215" height="447" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="foodmarket">Foodmarket</button>
+          <span class="strip__what">Food orders, wallet pay</span>
+          <span class="strip__year">2022</span>
+        </p>
+      </article>
+      <article class="strip" id="p-todos" data-group="apps" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="todos" data-index="0" aria-label="Open Todos, screen 1"><img src="assets/work/todos-1.webp" alt="Todos screen 1" width="207" height="418" loading="lazy"></button><button class="shot" type="button" data-project="todos" data-index="1" aria-label="Open Todos, screen 2"><img src="assets/work/todos-2.webp" alt="Todos screen 2" width="199" height="403" loading="lazy"></button><button class="shot" type="button" data-project="todos" data-index="2" aria-label="Open Todos, screen 3"><img src="assets/work/todos-3.webp" alt="Todos screen 3" width="199" height="401" loading="lazy"></button><button class="shot" type="button" data-project="todos" data-index="3" aria-label="Open Todos, screen 4"><img src="assets/work/todos-4.webp" alt="Todos screen 4" width="200" height="404" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="todos">Todos</button>
+          <span class="strip__what">Lists by project</span>
+          <span class="strip__year">2022</span>
+        </p>
+      </article></div>
+      <article class="strip" id="p-waysbook" data-group="apps" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="waysbook" data-index="0" aria-label="Open WaysBook, screen 1"><img src="assets/work/waysbook-1.webp" alt="WaysBook screen 1" width="540" height="311" loading="lazy"></button><button class="shot" type="button" data-project="waysbook" data-index="1" aria-label="Open WaysBook, screen 2"><img src="assets/work/waysbook-2.webp" alt="WaysBook screen 2" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="waysbook" data-index="2" aria-label="Open WaysBook, screen 3"><img src="assets/work/waysbook-3.webp" alt="WaysBook screen 3" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="waysbook" data-index="3" aria-label="Open WaysBook, screen 4"><img src="assets/work/waysbook-4.webp" alt="WaysBook screen 4" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="waysbook" data-index="4" aria-label="Open WaysBook, screen 5"><img src="assets/work/waysbook-5.webp" alt="WaysBook screen 5" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="waysbook" data-index="5" aria-label="Open WaysBook, screen 6"><img src="assets/work/waysbook-6.webp" alt="WaysBook screen 6" width="560" height="322" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="waysbook">WaysBook</button>
+          <span class="strip__what">Books, paper and PDF</span>
+          <span class="strip__year">2022</span>
+        </p>
+      </article>
+      <article class="strip" id="p-dumbmerch" data-group="apps" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="dumbmerch" data-index="0" aria-label="Open DumbMerch, screen 1"><img src="assets/work/dumbmerch-1.webp" alt="DumbMerch screen 1" width="540" height="311" loading="lazy"></button><button class="shot" type="button" data-project="dumbmerch" data-index="1" aria-label="Open DumbMerch, screen 2"><img src="assets/work/dumbmerch-2.webp" alt="DumbMerch screen 2" width="540" height="311" loading="lazy"></button><button class="shot" type="button" data-project="dumbmerch" data-index="2" aria-label="Open DumbMerch, screen 3"><img src="assets/work/dumbmerch-3.webp" alt="DumbMerch screen 3" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="dumbmerch" data-index="3" aria-label="Open DumbMerch, screen 4"><img src="assets/work/dumbmerch-4.webp" alt="DumbMerch screen 4" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="dumbmerch" data-index="4" aria-label="Open DumbMerch, screen 5"><img src="assets/work/dumbmerch-5.webp" alt="DumbMerch screen 5" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="dumbmerch" data-index="5" aria-label="Open DumbMerch, screen 6"><img src="assets/work/dumbmerch-6.webp" alt="DumbMerch screen 6" width="560" height="322" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="dumbmerch">DumbMerch</button>
+          <span class="strip__what">Marketplace with chat</span>
+          <span class="strip__year">2022</span>
+        </p>
+      </article>
+      <article class="strip" id="p-kidsministry" data-group="apps" data-reveal>
+        <div class="strip__track"><button class="shot" type="button" data-project="kidsministry" data-index="0" aria-label="Open Kidsministry, screen 1"><img src="assets/work/kidsministry-1.webp" alt="Kidsministry screen 1" width="630" height="362" loading="lazy"></button><button class="shot" type="button" data-project="kidsministry" data-index="1" aria-label="Open Kidsministry, screen 2"><img src="assets/work/kidsministry-2.webp" alt="Kidsministry screen 2" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="kidsministry" data-index="2" aria-label="Open Kidsministry, screen 3"><img src="assets/work/kidsministry-3.webp" alt="Kidsministry screen 3" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="kidsministry" data-index="3" aria-label="Open Kidsministry, screen 4"><img src="assets/work/kidsministry-4.webp" alt="Kidsministry screen 4" width="560" height="322" loading="lazy"></button><button class="shot" type="button" data-project="kidsministry" data-index="4" aria-label="Open Kidsministry, screen 5"><img src="assets/work/kidsministry-5.webp" alt="Kidsministry screen 5" width="540" height="311" loading="lazy"></button></div>
+        <p class="strip__cap">
+          <button class="strip__name" type="button" data-project="kidsministry">Kidsministry</button>
+          <span class="strip__what">Church kids attendance</span>
+          <span class="strip__year">2021</span>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Experience: two-ended rows with a preview -->
+  <section class="exp" id="experience" data-theme="dark" aria-labelledby="exp-title">
+    <div class="exp__list">
+      <h2 class="h-lead" id="exp-title" data-reveal>Where I’ve worked</h2>
+
+      <div class="group" data-reveal>
+        <p class="group__head"><span>HomeMaster, fullstack developer</span><span>2025 – now</span></p>
+        <ul>
+          <li data-preview="assets/nathanael.webp"><i class="dot dot--live"></i><span>LLM WhatsApp assistant for customers and cleaners</span><b>TypeScript</b></li>
+          <li data-preview="assets/nathanael.webp"><i class="dot"></i><span>Root-cause fixes, traced turn by turn, guarded by full-conversation tests</span><b>Deno</b></li>
+          <li data-preview="assets/nathanael.webp"><i class="dot"></i><span>Cleaner mobile web app and internal admin console</span><b>React, PostgreSQL</b></li>
+          <li data-preview="assets/nathanael.webp"><i class="dot"></i><span>Templates, feature flags, migrations and prompt budgets</span><b>Supabase</b></li>
+          <li data-preview="assets/work/memorylane-1.webp"><i class="dot"></i><span>Real usage gains on the B2B dashboard</span><b>2025</b></li>
+        </ul>
+      </div>
+
+      <div class="group" data-reveal>
+        <p class="group__head"><span>Mejik Utama Sugiharta, software engineer</span><span>2022 – now</span></p>
+        <ul>
+          <li data-preview="assets/work/tmii-1.webp"><i class="dot"></i><span>TMII ticketing, main backend business flow</span><b>NestJS, MongoDB</b></li>
+          <li data-preview="assets/work/tmii-3.webp"><i class="dot"></i><span>Host-to-host debit with Bank Jakarta over ISO 8583</span><b>Quarkus</b></li>
+          <li data-preview="assets/work/tmii-3.webp"><i class="dot"></i><span>KUE e-money cards and the Xendit gateway</span><b>Payments</b></li>
+          <li data-preview="assets/work/tmii-2.webp"><i class="dot"></i><span>MPOS app for Tianyu and PAX A920 Pro devices</span><b>Jetpack Compose</b></li>
+          <li data-preview="assets/nathanael.webp"><i class="dot"></i><span>Biometric KYC proof of concept: E-KTP data, fingerprint, SAM card decryption</span><b>Banking</b></li>
+          <li data-preview="assets/work/microgen-2.webp"><i class="dot"></i><span>Microgen low-code backend services</span><b>Go, MongoDB</b></li>
+          <li data-preview="assets/work/microgen-3.webp"><i class="dot"></i><span>Microgen deployments and orchestration</span><b>Kubernetes</b></li>
+        </ul>
+      </div>
+
+      <div class="group" data-reveal>
+        <p class="group__head"><span>Where I learned</span><span></span></p>
+        <ul>
+          <li data-preview="assets/work/waysbook-1.webp"><i class="dot"></i><span>DumbWays Indonesia, fullstack developer bootcamp</span><b>Apr 2022</b></li>
+          <li data-preview="assets/work/kidsministry-1.webp"><i class="dot"></i><span>SMA Talenta Bandung, science with an IT focus</span><b>2020</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="exp__peek" aria-hidden="true">
+      <div class="exp__frame"><img data-peek src="assets/nathanael.webp" alt="" width="320" height="320" loading="lazy"></div>
+      <figcaption data-peek-cap>Nathanael Valentino Davis</figcaption>
+    </figure>
+  </section>
+
+  <!-- About: side facts, wide paragraph -->
+  <section class="about" id="about" data-theme="coral" aria-labelledby="about-title">
+    <div class="about__row">
+      <div class="facts" data-reveal>
+        <h2 class="h-lead" id="about-title">About</h2>
+        <dl>
+          <div><dt>Based in</dt><dd>Bandung, West Java</dd></div>
+          <div><dt>Building since</dt><dd>2020, 4+ years paid</dd></div>
+          <div><dt>Works in</dt><dd>Go, TypeScript, Java, Python</dd></div>
+        </dl>
+      </div>
+      <p class="about__para" data-ink>I like the parts of software nobody sees until they break: the payment that has to settle with a bank at the gate of a theme park, the assistant that has to know a cleaner is sick before the customer does. I trace bugs to their first wrong turn, ship behind flags, and test whole conversations, not single replies.</p>
+    </div>
+
+    <div class="about__row about__row--lists">
+      <p class="about__word">Toolkit</p>
+      <ul class="rec" data-reveal>
+        <li><span>React, Next.js, Remix</span><b>Frontend</b></li>
+        <li><span>Node.js, NestJS, Express, Hono</span><b>Backend</b></li>
+        <li><span>Go services</span><b>Backend</b></li>
+        <li><span>Supabase Edge Functions, Deno</span><b>Serverless</b></li>
+        <li><span>Jetpack Compose, Flutter</span><b>Mobile</b></li>
+        <li><span>WhatsApp Business API</span><b>Messaging</b></li>
+      </ul>
+      <ul class="rec" data-reveal>
+        <li><span>PostgreSQL, MongoDB, Redis</span><b>Data</b></li>
+        <li><span>Kafka</span><b>Streaming</b></li>
+        <li><span>Docker, Kubernetes</span><b>DevOps</b></li>
+        <li><span>ISO 8583, Xendit, Midtrans</span><b>Payments</b></li>
+        <li><span>E-KTP, fingerprint, SAM</span><b>KYC</b></li>
+        <li><span>LLM prompts and evaluation</span><b>AI</b></li>
+      </ul>
+    </div>
+
+    <div class="about__row about__row--lists">
+      <p class="about__word">Record</p>
+      <ul class="rec" data-reveal>
+        <li><span>Real usage gains on the HomeMaster B2B dashboard</span><b>2025</b></li>
+        <li><span>Delivered and ran TMII ticketing</span><b>2024</b></li>
+      </ul>
+      <ul class="rec" data-reveal>
+        <li><span>Analytical observation</span><b>Habit</b></li>
+        <li><span>Decision making, clear communication</span><b>Habit</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact: lime field, moving strip, three-cell bar -->
+  <section class="contact" id="contact" data-theme="blue" aria-labelledby="contact-title">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track"><img src="assets/work/waysbook-2.webp" alt="" width="560" height="322" loading="lazy"><img src="assets/work/foodmarket-1.webp" alt="" width="233" height="491" loading="lazy"><img src="assets/work/microgen-3.webp" alt="" width="668" height="384" loading="lazy"><img src="assets/work/tmii-2.webp" alt="" width="332" height="530" loading="lazy"><img src="assets/work/kontenbase-3.webp" alt="" width="825" height="474" loading="lazy"><img src="assets/work/todos-3.webp" alt="" width="199" height="401" loading="lazy"><img src="assets/work/dumbmerch-2.webp" alt="" width="540" height="311" loading="lazy"><img src="assets/work/memorylane-1.webp" alt="" width="640" height="330" loading="lazy"><img src="assets/work/kidsministry-2.webp" alt="" width="560" height="322" loading="lazy"><img src="assets/work/foodmarket-4.webp" alt="" width="237" height="498" loading="lazy"><img src="assets/work/waysbook-5.webp" alt="" width="560" height="322" loading="lazy"><img src="assets/work/microgen-4.webp" alt="" width="668" height="384" loading="lazy"><img src="assets/work/waysbook-2.webp" alt="" width="560" height="322" loading="lazy"><img src="assets/work/foodmarket-1.webp" alt="" width="233" height="491" loading="lazy"><img src="assets/work/microgen-3.webp" alt="" width="668" height="384" loading="lazy"><img src="assets/work/tmii-2.webp" alt="" width="332" height="530" loading="lazy"><img src="assets/work/kontenbase-3.webp" alt="" width="825" height="474" loading="lazy"><img src="assets/work/todos-3.webp" alt="" width="199" height="401" loading="lazy"><img src="assets/work/dumbmerch-2.webp" alt="" width="540" height="311" loading="lazy"><img src="assets/work/memorylane-1.webp" alt="" width="640" height="330" loading="lazy"><img src="assets/work/kidsministry-2.webp" alt="" width="560" height="322" loading="lazy"><img src="assets/work/foodmarket-4.webp" alt="" width="237" height="498" loading="lazy"><img src="assets/work/waysbook-5.webp" alt="" width="560" height="322" loading="lazy"><img src="assets/work/microgen-4.webp" alt="" width="668" height="384" loading="lazy"></div>
+    </div>
+    <h2 class="h-head" id="contact-title" data-reveal>Start a conversation</h2>
+    <form class="cells" data-mail data-reveal action="mailto:nathanael.vd@gmail.com" method="get" enctype="text/plain">
+      <label class="cell"><span class="sr">Your name</span><input name="name" type="text" placeholder="Your name" autocomplete="name" required></label>
+      <label class="cell"><span class="sr">What it’s about</span><input name="topic" type="text" placeholder="What it’s about" required></label>
+      <button class="cell cell--go" type="submit" data-magnet><span>Write the email</span></button>
+      <p class="cells__note">Opens your mail app with this filled in.</p>
+      <p class="cells__note cells__note--end">Or message me on <a href="https://wa.me/6285724367790">WhatsApp</a></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot" data-theme="dark">
+  <div class="tile tile--say" data-reveal>
+    <p>Backend and AI engineer, building from Bandung.</p>
+    <small>© 2026 Nathanael Valentino Davis, aka drScripts</small>
+  </div>
+  <nav class="tile tile--nav" aria-label="Footer" data-reveal>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="https://www.linkedin.com/in/nathanael-valentino-davis/">LinkedIn</a>
+  </nav>
+  <div class="tile tile--time" data-reveal>
+    <p>Bandung, Indonesia</p>
+    <p class="clock"><span data-clock>--:--</span> WIB</p>
+  </div>
+  <div class="tile tile--mail" data-reveal>
+    <a href="mailto:nathanael.vd@gmail.com">nathanael.vd@gmail.com</a>
+  </div>
+  <div class="tile tile--name" data-reveal><p class="wordmark" aria-hidden="true" data-wordmark>drScripts</p></div>
+  <a class="tile tile--go" href="mailto:nathanael.vd@gmail.com?subject=Hello%20Nathanael" data-reveal>
+    <span>Say hello</span>
+    <svg data-magnet viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M14 50 50 14M22 14h28v28" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+  </a>
+</footer>
+
+<dialog class="sheet" data-sheet-dialog aria-labelledby="sheet-title">
+  <div class="sheet__inner">
+    <header class="sheet__head">
+      <h2 class="h-head" id="sheet-title" data-s-title>Project</h2>
+      <div class="sheet__ctrl">
+        <button type="button" data-s-prev aria-label="Previous project">Prev</button>
+        <button type="button" data-s-next aria-label="Next project">Next</button>
+        <button type="button" data-s-close aria-label="Close">Close</button>
+      </div>
+    </header>
+    <div class="sheet__gallery" data-s-gallery></div>
+    <div class="sheet__info">
+      <p class="sheet__desc" data-s-desc></p>
+      <div>
+        <p class="sheet__year" data-s-year></p>
+        <ul class="sheet__tech" data-s-tech></ul>
+        <ul class="sheet__links" data-s-links></ul>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="cursor" aria-hidden="true" data-cursor><span>Open</span></div>
+
+<script type="application/json" id="projects">{"memorylane": {"name": "Memorylane", "year": "2025", "desc": "An AI-powered care platform on WhatsApp and a companion app. Families pair with a loved one using a simple code, then get health and activity updates, set reminders and manage subscriptions. It answers questions, sends personal greetings, suggests activities and turns shared stories into a digital life book.", "tech": ["Hono", "Remix", "PostgreSQL", "Google Cloud", "Firestore"], "links": [], "imgs": [{"src": "assets/work/memorylane-1.webp", "w": 640, "h": 330}, {"src": "assets/work/memorylane-2.webp", "w": 281, "h": 640}, {"src": "assets/work/memorylane-3.webp", "w": 281, "h": 640}], "short": "Care on WhatsApp"}, "tmii": {"name": "TMII Ticketing", "year": "2022–24", "desc": "The ticketing system for Taman Mini Indonesia Indah. Visitors buy entry and attraction tickets on Mobile Point of Sale devices at the park, with real-time visitor management. Payments settle host-to-host with Bank Jakarta over ISO 8583, through KUE e-money cards, and online through Xendit.", "tech": ["NestJS", "MongoDB", "Quarkus", "Kafka", "Android", "Bank DKI", "Xendit"], "links": [], "imgs": [{"src": "assets/work/tmii-1.webp", "w": 332, "h": 524}, {"src": "assets/work/tmii-2.webp", "w": 332, "h": 530}, {"src": "assets/work/tmii-3.webp", "w": 328, "h": 527}], "short": "Park gate payments"}, "microgen": {"name": "Microgen", "year": "2022", "desc": "A low-code platform that generates enterprise backends from a database schema: GraphQL and REST APIs, authentication and authorization, file storage and real-time sync over WebSockets. I worked on its Go services and ran its microservice deployments on Kubernetes.", "tech": ["Go", "MongoDB", "Kafka", "GraphQL", "Docker", "Kubernetes"], "links": [], "imgs": [{"src": "assets/work/microgen-1.webp", "w": 668, "h": 384}, {"src": "assets/work/microgen-2.webp", "w": 668, "h": 384}, {"src": "assets/work/microgen-3.webp", "w": 668, "h": 384}, {"src": "assets/work/microgen-4.webp", "w": 668, "h": 384}], "short": "Low-code backend generator"}, "kontenbase": {"name": "Kontenbase", "year": "2022", "desc": "A no-code platform where people build their own backend, or a whole application, without writing code. I worked on it as a backend developer.", "tech": ["Go", "MongoDB", "Kafka"], "links": [], "imgs": [{"src": "assets/work/kontenbase-1.webp", "w": 825, "h": 474}, {"src": "assets/work/kontenbase-2.webp", "w": 825, "h": 474}, {"src": "assets/work/kontenbase-3.webp", "w": 825, "h": 474}, {"src": "assets/work/kontenbase-4.webp", "w": 825, "h": 474}], "short": "No-code app builder"}, "foodmarket": {"name": "Foodmarket", "year": "2022", "desc": "A mobile app for ordering food and paying with a digital wallet through the Midtrans payment gateway.", "tech": ["Flutter", "Laravel", "Midtrans", "MySQL"], "links": [["Frontend repo", "https://bit.ly/food-market-fe"], ["Backend repo", "https://bit.ly/food-market-be"]], "imgs": [{"src": "assets/work/foodmarket-1.webp", "w": 233, "h": 491}, {"src": "assets/work/foodmarket-2.webp", "w": 215, "h": 449}, {"src": "assets/work/foodmarket-3.webp", "w": 242, "h": 509}, {"src": "assets/work/foodmarket-4.webp", "w": 237, "h": 498}, {"src": "assets/work/foodmarket-5.webp", "w": 236, "h": 496}, {"src": "assets/work/foodmarket-6.webp", "w": 215, "h": 447}], "short": "Food orders, wallet pay"}, "todos": {"name": "Todos", "year": "2022", "desc": "A mobile app for managing to-do lists, grouped into as many projects as you need.", "tech": ["React Native", "Expo", "Express", "Socket.IO", "PostgreSQL"], "links": [["Frontend repo", "https://bit.ly/todos-nvd"], ["Backend repo", "https://bit.ly/todo-be"], ["Download app", "https://bit.ly/todo-app-nvd"]], "imgs": [{"src": "assets/work/todos-1.webp", "w": 207, "h": 418}, {"src": "assets/work/todos-2.webp", "w": 199, "h": 403}, {"src": "assets/work/todos-3.webp", "w": 199, "h": 401}, {"src": "assets/work/todos-4.webp", "w": 200, "h": 404}], "short": "Lists by project"}, "waysbook": {"name": "WaysBook", "year": "2022", "desc": "A bookshop where every purchase brings both the printed book and its PDF edition, with online payment.", "tech": ["React", "Express", "Socket.IO", "Midtrans", "PostgreSQL"], "links": [["Frontend repo", "https://bit.ly/ways-book-fe"], ["Backend repo", "https://bit.ly/ways-book-be"], ["Visit app", "https://shorturl.at/iCIRW"]], "imgs": [{"src": "assets/work/waysbook-1.webp", "w": 540, "h": 311}, {"src": "assets/work/waysbook-2.webp", "w": 560, "h": 322}, {"src": "assets/work/waysbook-3.webp", "w": 560, "h": 322}, {"src": "assets/work/waysbook-4.webp", "w": 560, "h": 322}, {"src": "assets/work/waysbook-5.webp", "w": 560, "h": 322}, {"src": "assets/work/waysbook-6.webp", "w": 560, "h": 322}], "short": "Books, paper and PDF"}, "dumbmerch": {"name": "DumbMerch", "year": "2022", "desc": "A marketplace for any kind of product, with live chat between buyer and seller and many online payment methods.", "tech": ["React", "Express", "Socket.IO", "Midtrans", "PostgreSQL"], "links": [["Frontend repo", "https://bit.ly/dumbmearch"], ["Backend repo", "https://bit.ly/dumbmearch-be-nvd"], ["Visit app", "https://bit.ly/dumbmearch-nvd"]], "imgs": [{"src": "assets/work/dumbmerch-1.webp", "w": 540, "h": 311}, {"src": "assets/work/dumbmerch-2.webp", "w": 540, "h": 311}, {"src": "assets/work/dumbmerch-3.webp", "w": 560, "h": 322}, {"src": "assets/work/dumbmerch-4.webp", "w": 560, "h": 322}, {"src": "assets/work/dumbmerch-5.webp", "w": 560, "h": 322}, {"src": "assets/work/dumbmerch-6.webp", "w": 560, "h": 322}], "short": "Marketplace with chat"}, "kidsministry": {"name": "Kidsministry", "year": "2021", "desc": "A web app for a church's children's ministry. Mentors record attendance with photos and videos, which go straight to Google Drive through the Google APIs so the YouTube editor can pick them up.", "tech": ["CodeIgniter", "Google APIs", "JavaScript"], "links": [["Repository", "https://bit.ly/kidsministrys"], ["Visit app", "https://kidsministry.site/"]], "imgs": [{"src": "assets/work/kidsministry-1.webp", "w": 630, "h": 362}, {"src": "assets/work/kidsministry-2.webp", "w": 560, "h": 322}, {"src": "assets/work/kidsministry-3.webp", "w": 560, "h": 322}, {"src": "assets/work/kidsministry-4.webp", "w": 560, "h": 322}, {"src": "assets/work/kidsministry-5.webp", "w": 540, "h": 311}], "short": "Church kids attendance"}}</script>
+<script src="main.js" defer></script>
+</body>
+</html>
